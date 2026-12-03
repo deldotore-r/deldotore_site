@@ -18,7 +18,7 @@ The automated pipeline ensures that the infrastructure reflects the code state i
 
 ## Site structure
 - `index.html` (English) and `index-pt.html` (Portuguese): the home pages.
-- `styles.css` and `script.js`: shared by every page.
+- `styles.css` and `script.js`: shared by every page. When `styles.css` changes, bump the `?v=` date in the stylesheet links (home pages and `blog/`) so browsers fetch the new version.
 - `blog/`: articles hosted on the site.
 - `docs/`: the CV PDFs, built from `cv-src/` (which carries its own copy of the Public Sans font, SIL Open Font License).
 
